@@ -1,0 +1,18 @@
+
+# Sanal ortam
+python_projesi/
+venv/
+.venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+
+# Pytest önbelleği
+.pytest_cache/
+
+# Yerel veritabanı
+gorevler.db
+
+# Ortam değişkenleri
+.env
