@@ -1,3 +1,10 @@
+# Projeyi Dosyalarını Kurmak İçin Kodlar
+
+1.Adım
+pip install -r requirements.txt
+2.Adım
+python app.py
+
 # Görev Yönetim API
 
 ## 1. Proje Hakkında
