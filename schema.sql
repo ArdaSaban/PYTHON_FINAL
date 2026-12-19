@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS gorevler (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    baslik TEXT NOT NULL,
+    aciklama TEXT,
+    tamamlandi INTEGER DEFAULT 0,
+    olusturma TEXT DEFAULT CURRENT_TIMESTAMP
+);
